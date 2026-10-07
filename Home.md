@@ -1,1 +1,1 @@
-Welcome to the Robottikerho_OTiT_SIK_OLTO wiki!
+Tervetuloa OTiT X SIK X OLTO robottikerho wikille!
