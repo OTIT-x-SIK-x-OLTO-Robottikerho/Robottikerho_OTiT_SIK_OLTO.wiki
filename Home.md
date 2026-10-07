@@ -1,10 +1,10 @@
 Tervetuloa OTiT X SIK X OLTO robottikerho wikille!
 
 ***
-#miten kirjoittaa markdownia.  
+# miten kirjoittaa markdownia.  
 https://www.markdownguide.org/basic-syntax/#line-breaks
 
-#pieni esittely  
+# pieni esittely  
 tekstiä..  
   
 
