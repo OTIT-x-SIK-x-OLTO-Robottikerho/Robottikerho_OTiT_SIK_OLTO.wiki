@@ -1,10 +1,13 @@
 Tervetuloa OTiT X SIK X OLTO robottikerho wikille!
 
-#pieni esittely
-tekstiä...
+***
 
-#Ohjeita miten päästä alkuun.
- tekstiä...
+#pieni esittely  
+tekstiä..  
+  
 
-#dokumentaatio / contribuutio ohjeet
-  tekstiä...
+# Ohjeita miten päästä alkuun.  
+ tekstiä...  
+
+# dokumentaatio / contribuutio ohjeet  
+  tekstiä...  
